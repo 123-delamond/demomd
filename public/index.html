@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#05010f">
+<meta name="theme-color" content="#080a0d">
 <link rel="icon" href="https://i.postimg.cc/2yjJvPwd/IMG-20261224-WA0006.jpg">
 <title>{{BOT_NAME}} — WhatsApp Pairing</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -412,7 +412,152 @@ footer a:hover{text-decoration:underline}
   .reveal{opacity:1;transform:none}
 }
 </style>
-<style id="themeVars">:root{--void:#0b0817;--void2:#161126;--magenta:#8b5cf6;--violet:#8b5cf6;--cyan:#c084fc;--bone:#f1ecff;--muted:#a79bc9;}</style>
+<style id="themeVars">
+:root{
+  --void:#080a0d;
+  --void2:#101318;
+  --magenta:#c8a96b;
+  --violet:#667085;
+  --cyan:#dfe5ed;
+  --volt:#d8b66a;
+  --bone:#f4f3ef;
+  --muted:#9aa2af;
+  --panel:rgba(18,21,26,.82);
+  --line:rgba(200,169,107,.16);
+}
+body{
+  background:
+    radial-gradient(90% 70% at 50% -10%,rgba(75,82,94,.22),transparent 58%),
+    linear-gradient(145deg,#090b0e 0%,#101318 52%,#080a0d 100%);
+}
+.aurora i{filter:blur(90px);opacity:.12}
+.aurora .a1{background:radial-gradient(circle,rgba(200,169,107,.42),transparent 68%)}
+.aurora .a2{background:radial-gradient(circle,rgba(125,145,172,.35),transparent 68%)}
+.aurora .a3{background:radial-gradient(circle,rgba(102,112,133,.28),transparent 68%)}
+.gridfx{
+  opacity:.12;
+  background:
+    linear-gradient(rgba(200,169,107,.08) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(223,229,237,.05) 1px,transparent 1px);
+  background-size:48px 48px;
+}
+.streaks{display:none}
+.vignette{background:radial-gradient(95% 80% at 50% 36%,transparent 48%,rgba(2,3,5,.78) 100%)}
+.avatar-wrap .ring{
+  background:conic-gradient(from 0deg,#c8a96b,#f1dfb9,#667085,transparent 62%,#c8a96b);
+  filter:drop-shadow(0 0 10px rgba(200,169,107,.38))
+}
+.avatar-wrap .ring2{
+  border-color:rgba(223,229,237,.28);
+  filter:drop-shadow(0 0 6px rgba(223,229,237,.18))
+}
+.avatar{
+  background:radial-gradient(circle at 34% 28%,#323740,#17191d 72%);
+  border-color:rgba(244,243,239,.22);
+  box-shadow:
+    0 0 0 4px rgba(200,169,107,.12),
+    0 0 34px rgba(200,169,107,.2),
+    0 26px 50px rgba(0,0,0,.72)
+}
+.hero-title,
+.brand h1,
+section.block h2{
+  background:linear-gradient(92deg,#fff 5%,#dfe5ed 46%,#c8a96b 82%,#f1dfb9);
+  filter:drop-shadow(0 3px 2px rgba(0,0,0,.8)) drop-shadow(0 0 14px rgba(200,169,107,.16))
+}
+.hero-tag{color:#dfe5ed;text-shadow:0 1px 8px rgba(0,0,0,.9)}
+.card{
+  background:linear-gradient(155deg,rgba(32,35,40,.94),rgba(13,15,18,.96));
+  border-color:rgba(200,169,107,.24);
+  box-shadow:
+    0 26px 60px rgba(0,0,0,.72),
+    0 0 34px rgba(200,169,107,.08),
+    inset 0 1px 0 rgba(255,255,255,.1)
+}
+.card::before{
+  background:linear-gradient(90deg,transparent,#c8a96b 28%,#dfe5ed 72%,transparent);
+  box-shadow:0 0 12px rgba(200,169,107,.28)
+}
+.card::after{background:linear-gradient(118deg,rgba(255,255,255,.05),transparent 38%)}
+.divider::before{background:linear-gradient(90deg,transparent,rgba(200,169,107,.5))}
+.divider::after{background:linear-gradient(90deg,rgba(223,229,237,.38),transparent)}
+.cc-wrap,.num-wrap,.country-btn{
+  background:linear-gradient(180deg,rgba(9,11,14,.92),rgba(18,21,25,.82));
+  border-color:rgba(223,229,237,.13);
+  box-shadow:inset 0 5px 12px rgba(0,0,0,.58),0 10px 22px rgba(0,0,0,.28)
+}
+.cc-wrap:focus-within,.num-wrap:focus-within{
+  border-color:rgba(200,169,107,.72);
+  box-shadow:inset 0 5px 12px rgba(0,0,0,.58),0 0 0 3px rgba(200,169,107,.08),0 0 20px rgba(200,169,107,.12)
+}
+.cc-wrap span{color:#c8a96b;text-shadow:none}
+.btn{
+  background:linear-gradient(92deg,#a88750,#c8a96b 48%,#d7c18f);
+  color:#090b0d;
+  text-shadow:none;
+  box-shadow:
+    0 7px 0 #4e4028,
+    0 18px 36px rgba(200,169,107,.16),
+    inset 0 1px 0 rgba(255,255,255,.48),
+    inset 0 -8px 16px rgba(85,67,35,.24)
+}
+.btn:hover{filter:brightness(1.05)}
+.btn:active{box-shadow:0 2px 0 #4e4028,0 10px 22px rgba(200,169,107,.14)}
+.btn.copy{
+  color:#eef1f4;
+  background:linear-gradient(92deg,rgba(223,229,237,.12),rgba(102,112,133,.24));
+  border-color:rgba(223,229,237,.22);
+  box-shadow:0 6px 0 #252a31,0 16px 30px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.18)
+}
+.join-btn{
+  background:linear-gradient(92deg,rgba(39,91,68,.46),rgba(20,54,41,.52));
+  border-color:rgba(119,183,151,.42);
+  box-shadow:0 6px 0 rgba(15,45,33,.95),0 18px 36px rgba(28,92,64,.16)
+}
+.code-boxes i{
+  background:linear-gradient(180deg,rgba(41,44,50,.92),rgba(14,16,19,.96));
+  border-color:rgba(200,169,107,.42);
+  box-shadow:0 6px 0 rgba(31,27,20,.95),0 14px 24px rgba(0,0,0,.52),inset 0 1px 0 rgba(255,255,255,.12);
+  text-shadow:0 0 12px rgba(200,169,107,.38)
+}
+.panel{
+  background:rgba(18,21,26,.78);
+  border-color:rgba(223,229,237,.09);
+  box-shadow:0 20px 44px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.045)
+}
+.rule::before{background:linear-gradient(90deg,rgba(200,169,107,.7),transparent)}
+.rule i{background:#dfe5ed;box-shadow:0 0 8px rgba(223,229,237,.5)}
+.fact .big{color:#d8b66a;text-shadow:none}
+.features h3,.lead b{color:#d8b66a}
+.features code{color:#d8b66a;border-color:rgba(216,182,106,.24);background:rgba(216,182,106,.055)}
+.steps .n{
+  background:linear-gradient(135deg,#9a7b45,#c8a96b);
+  box-shadow:0 4px 0 #4e4028,0 10px 24px rgba(200,169,107,.12)
+}
+.faq summary::after{color:#c8a96b;text-shadow:none}
+.ceo{
+  background:linear-gradient(150deg,rgba(200,169,107,.07),rgba(14,16,19,.92) 55%,rgba(223,229,237,.035));
+  border-color:rgba(200,169,107,.18);
+  box-shadow:0 24px 52px rgba(0,0,0,.56),inset 0 1px 0 rgba(255,255,255,.08)
+}
+.ceo .mark{
+  background:radial-gradient(circle at 34% 28%,#42474f,#17191d 72%);
+  border-color:rgba(244,243,239,.2);
+  box-shadow:0 0 0 4px rgba(200,169,107,.12),0 0 34px rgba(200,169,107,.16),0 22px 42px rgba(0,0,0,.62)
+}
+.ceo h3{
+  background:linear-gradient(92deg,#fff,#dfe5ed 58%,#c8a96b);
+  -webkit-background-clip:text;background-clip:text
+}
+.ceo .role{color:#dfe5ed}
+footer{background:linear-gradient(180deg,transparent,rgba(5,6,8,.86));border-top-color:rgba(223,229,237,.09)}
+footer .fname{text-shadow:0 0 12px rgba(200,169,107,.16)}
+#toast{
+  background:linear-gradient(180deg,rgba(35,38,43,.98),rgba(10,12,15,.98));
+  border-color:rgba(200,169,107,.34);
+  box-shadow:0 20px 40px rgba(0,0,0,.72),0 0 22px rgba(200,169,107,.12)
+}
+</style>
 </head>
 <body>
 <div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>

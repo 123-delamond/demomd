@@ -21,7 +21,7 @@ Group mein bot owner `.makemeadmin` bhej kar khud ko admin bana sakta hai; bot k
 
 ## ricomd AI chatbot
 
-Create a Hugging Face access token with permission to call Inference Providers, then add it to Railway as `HF_TOKEN`. The optional `HF_MODEL` variable defaults to `Qwen/Qwen2.5-7B-Instruct:fastest`. In the owner's chat, use `.chatbot on`, `.chatbot off`, or `.chatbot status`; while enabled, ricomd replies to text messages in private chats, not groups. Replies use the configured `global.location` (currently Ghana) and identify the owner as ricomd. Message text is sent to the selected Hugging Face inference provider to generate replies. Free usage is quota-limited and may vary by account, model, and provider; check Hugging Face billing before enabling paid usage. Chat context is held in memory and resets when the bot restarts.
+Create a Hugging Face access token with permission to call Inference Providers, then add it to Railway as `HF_TOKEN`. The optional `HF_MODEL` variable defaults to `Qwen/Qwen2.5-7B-Instruct:fastest`. The owner of each paired WhatsApp session can use `.chatbot on`, `.chatbot off`, or `.chatbot status`; its setting is independent per paired session. While enabled, ricomd replies to text messages in private chats, not groups. Replies use the configured `global.location` (currently Ghana) and identify the owner as ricomd. Message text is sent to the selected Hugging Face inference provider to generate replies. Free usage is quota-limited and may vary by account, model, and provider; check Hugging Face billing before enabling paid usage. Chat context is held in memory and resets when the bot restarts.
 
 ## Config
 

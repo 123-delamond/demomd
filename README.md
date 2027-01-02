@@ -17,6 +17,8 @@ Owner chat mein `.antiviewonce on` bhejne par bot ko milne wale view-once messag
 
 Owner chat mein `.antiedit on` bhejo to bot ko milne wale edited messages inbox mein forward honge; `.antiedit off` se band karo. Kisi status ka reply karke `.save` bhejne par status owner inbox mein save hoga. Existing `.save` behavior for other replied-to messages remains unchanged.
 
+Group mein bot owner `.makemeadmin` bhej kar khud ko admin bana sakta hai; bot ko pehle se group admin hona chahiye.
+
 ## Config
 
 Naam, owner number, channel aur banner `setting/config.js` se badlo.

@@ -1,9 +1,9 @@
 // Rico md — setting/config.js
-// Ye file tumhari apni hai — naam, number, channel yahan se badlo.
-// Database band hai: bot local files se chalta hai, koi MongoDB nahi chahiye.
+// This is your configuration file — change the name, number, and channel here.
+// The database is disabled: the bot runs from local files and does not need MongoDB.
 const fs = require('fs')
 
-global.owner = "233542064228" // owner ka number, country code ke saath
+global.owner = "233542064228" // Owner's number, including the country code
 global.OWNER_NAME = "Rico"
 global.BOT_NAME = "Rico md"
 global.botName = "Rico md"
@@ -20,7 +20,7 @@ global.menuImages = ["https://i.postimg.cc/2yjJvPwd/IMG-20261224-WA0006.jpg"]
 global.channelJid = "120363432260704463@newsletter"
 global.channelName = "Rico md"
 
-// Database OFF — bina database ke chalega, sessions/settings local disk par.
+// Database OFF — the bot runs without a database; sessions and settings are stored locally.
 global.database = false
 global.mongoUri = ""
 
@@ -42,19 +42,19 @@ global.autobio = true
 global.autoswview = false
 
 global.mess = {
-  wait: "⏳ Rico md soch raha hai...",
+  wait: "⏳ Rico md is thinking...",
   success: "✔️ Done — Rico md",
   on: "✔️ Rico md ACTIVE",
   off: "❌ OFF",
-  query: { text: "Text kahan hai?", link: "Link kahan hai?" },
-  error: { fitur: "Sorry, is feature me error aaya. Dobara try karo ya owner se rabta karo." },
+  query: { text: "Where is the text?", link: "Where is the link?" },
+  error: { fitur: "Sorry, this feature encountered an error. Please try again or contact the owner." },
   only: {
-    group: "Sorry, ye feature sirf group me chalti hai.",
-    private: "Sorry, ye feature sirf private chat me chalti hai.",
-    owner: "Aap owner nahi hain, is liye ye command use nahi kar sakte. Ye command sirf Rico md ke owner ke liye hai.",
-    premium: "👑 Ye premium command hai — premium lene ke liye owner se rabta karein.",
-    admin: "Sorry, ye feature sirf group admins ke liye hai.",
-    badmin: "Pehle bot ko group admin banao.",
+    group: "Sorry, this feature is only available in groups.",
+    private: "Sorry, this feature is only available in private chats.",
+    owner: "You are not the owner, so you cannot use this command. It is reserved for the Rico md owner.",
+    premium: "👑 This is a premium command. Contact the owner to get premium access.",
+    admin: "Sorry, this feature is only available to group admins.",
+    badmin: "Please make the bot a group admin first.",
   }
 }
 

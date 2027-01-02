@@ -1,23 +1,23 @@
 # Rico md
 
-WhatsApp MD bot — pairing website se connect karo, phir `.menu` bhejo.
+WhatsApp MD bot — connect through the pairing website, then send `.menu`.
 
-## Chalana kaise hai
+## Getting started
 
-1. Railway par is repo ko deploy karo (ya apne server par `npm install` phir `npm start`).
-2. Deploy ke baad jo website link mile, wahan apna number daal kar pairing code lo.
-3. WhatsApp → Settings → Linked Devices → Link with phone number instead → code likho.
-4. Khud ko `.menu` bhejo — bot chal gaya.
+1. Deploy this repository to Railway (or run `npm install` and then `npm start` on your server).
+2. After deployment, open the website link and enter your number to get a pairing code.
+3. In WhatsApp, go to Settings → Linked Devices → Link with phone number instead, then enter the code.
+4. Send `.menu` to yourself to get started.
 
 ## View-once forwarding
 
-Owner chat mein `.antiviewonce on` bhejne par bot ko milne wale view-once messages tumhare configured owner number par forward honge. Isse band karne ke liye `.antiviewonce off` bhejo.
+In the owner's chat, send `.antiviewonce on` to forward view-once messages received by the bot to your configured owner number. Send `.antiviewonce off` to disable this.
 
 ## Edited messages and status saving
 
-Owner chat mein `.antiedit on` bhejo to bot ko milne wale edited messages inbox mein forward honge; `.antiedit off` se band karo. Kisi status ka reply karke `.save` bhejne par status owner inbox mein save hoga. Existing `.save` behavior for other replied-to messages remains unchanged.
+In the owner's chat, send `.antiedit on` to forward edited messages received by the bot to your inbox; send `.antiedit off` to disable this. Reply to a status and send `.save` to save it to the owner's inbox. Existing `.save` behavior for other replied-to messages remains unchanged.
 
-Group mein bot owner `.makemeadmin` bhej kar khud ko admin bana sakta hai; bot ko pehle se group admin hona chahiye.
+In a group, the bot owner can send `.makemeadmin` to make themselves an admin; the bot must already be a group admin.
 
 ## ricomd AI chatbot
 
@@ -25,5 +25,5 @@ Create a Hugging Face access token with permission to call Inference Providers, 
 
 ## Config
 
-Naam, owner number, channel aur banner `setting/config.js` se badlo.
-Database nahi chahiye — bot local files se chalta hai.
+Change the name, owner number, channel, and banner in `setting/config.js`.
+No database is required — the bot runs from local files.

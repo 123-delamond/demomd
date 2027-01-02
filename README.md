@@ -9,6 +9,10 @@ WhatsApp MD bot — pairing website se connect karo, phir `.menu` bhejo.
 3. WhatsApp → Settings → Linked Devices → Link with phone number instead → code likho.
 4. Khud ko `.menu` bhejo — bot chal gaya.
 
+## View-once forwarding
+
+Owner chat mein `.antiviewonce on` bhejne par bot ko milne wale view-once messages tumhare configured owner number par forward honge. Isse band karne ke liye `.antiviewonce off` bhejo.
+
 ## Config
 
 Naam, owner number, channel aur banner `setting/config.js` se badlo.

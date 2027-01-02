@@ -13,6 +13,10 @@ WhatsApp MD bot — pairing website se connect karo, phir `.menu` bhejo.
 
 Owner chat mein `.antiviewonce on` bhejne par bot ko milne wale view-once messages tumhare configured owner number par forward honge. Isse band karne ke liye `.antiviewonce off` bhejo.
 
+## Edited messages and status saving
+
+Owner chat mein `.antiedit on` bhejo to bot ko milne wale edited messages inbox mein forward honge; `.antiedit off` se band karo. Kisi status ka reply karke `.save` bhejne par status owner inbox mein save hoga. Existing `.save` behavior for other replied-to messages remains unchanged.
+
 ## Config
 
 Naam, owner number, channel aur banner `setting/config.js` se badlo.
